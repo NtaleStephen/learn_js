@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        function show_prompt() {
+            var name = prompt("What is your name?", "Harry Potter");
+            if (name != null) {
+                document.write("Hello " + name + "! How are you today?");
+            }
+        }
+    </script>
+</head>
+<body>
+    <input type="button" onclick="show_prompt()" value="Show Prompt Box" />
+    
+</body>
+</html>
